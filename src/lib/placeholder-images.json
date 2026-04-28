@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-christ",
+      "description": "Visual principal do Kit de Atividades com Cristo",
+      "imageUrl": "/produto.png",
+      "imageHint": "cristo crianças"
+    },
+    {
+      "id": "kit-mockup",
+      "description": "Mockup 3D do kit digital de atividades",
+      "imageUrl": "/produto.png",
+      "imageHint": "livro digital"
+    },
+    {
+      "id": "family-devotional",
+      "description": "Pais e filhos realizando atividades espirituais juntos",
+      "imageUrl": "https://picsum.photos/seed/family/800/600",
+      "imageHint": "família orando"
+    },
+    {
+      "id": "kids-art",
+      "description": "Crianças colorindo desenhos bíblicos",
+      "imageUrl": "https://picsum.photos/seed/art/600/400",
+      "imageHint": "crianças pintando"
+    }
+  ]
+}

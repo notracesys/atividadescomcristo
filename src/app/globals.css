@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 30% 95%; /* Cor Areia Suave */
+    --foreground: 225 64% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 225 64% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 225 64% 10%;
+    --primary: 225 64% 33%; /* #1E3A8A Blue */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 48 96% 53%; /* #FACC15 Yellow */
+    --secondary-foreground: 225 64% 10%;
+    --muted: 40 20% 90%;
+    --muted-foreground: 225 20% 40%;
+    --accent: 142 71% 45%; /* #22C55E Green */
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 40 15% 85%;
+    --input: 40 15% 85%;
+    --ring: 225 64% 33%;
+    --radius: 1.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline font-bold;
+  }
+}
+
+.section-animate {
+  opacity: 0;
+}
+
+.section-animate.visible {
+  animation: fade-in-up 0.8s ease-out forwards;
+}
+
+@keyframes fade-in-up {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,29 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-kids",
+      "description": "Happy children learning and playing in a spiritual context",
+      "imageUrl": "https://picsum.photos/seed/kids1/1200/800",
+      "imageHint": "happy children"
+    },
+    {
+      "id": "kit-components",
+      "description": "Educational activity kit for kids with books and colors",
+      "imageUrl": "https://picsum.photos/seed/kit/800/600",
+      "imageHint": "activity kit"
+    },
+    {
+      "id": "family-reading",
+      "description": "Parents reading stories to children",
+      "imageUrl": "https://picsum.photos/seed/family/800/600",
+      "imageHint": "family reading"
+    },
+    {
+      "id": "virtues-art",
+      "description": "Children creating art about kindness and love",
+      "imageUrl": "https://picsum.photos/seed/virtue/600/400",
+      "imageHint": "kids art"
+    }
+  ]
+}
